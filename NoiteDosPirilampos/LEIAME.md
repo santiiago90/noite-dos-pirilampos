@@ -55,8 +55,4 @@ Todas as imagens e sons foram feitos de raiz para este jogo (originais).
 | `imagens/cenario/` | `lua`, `arvore_longe`, `arvore_perto`, `rocha_longe`, `rocha_perto`, `estalactite`, `chao_floresta`, `plataforma_floresta`, `chao_caverna`, `plataforma_caverna`, `cabana` |
 | `sons/` | `apanhar`, `salto`, `dano`, `guincho`, `vitoria`, `derrota` (WAV) |
 
-Para mudar o aspeto do jogo basta substituir um destes ficheiros por outro
-com o mesmo nome. Os ficheiros que cada nível usa estão no `tema` de
-`src/niveis.js`.
 
-A cabana foi adaptada da ilustração do projeto anterior *O Bosque dos Pirilampos*.
