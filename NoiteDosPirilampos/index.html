@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noite dos Pirilampos</title>
+</head>
+<body>
+    <div id="jogo"></div>
+
+    <!-- HUD (preenchido pelo jogo) -->
+    <div id="hud" class="escondido">
+        <div class="hud-caixa" id="hud-nivel">Nível 1</div>
+        <div class="hud-caixa" id="hud-vidas">❤❤❤</div>
+        <div class="hud-caixa" id="hud-pirilampos">✨ 0 / 0</div>
+        <div class="hud-caixa" id="hud-tempo">⏱ 0:00</div>
+        <div class="hud-caixa hud-luz">
+            <span>Luz</span>
+            <div class="barra"><div id="hud-luz-barra"></div></div>
+        </div>
+    </div>
+
+    <div id="mensagem" class="escondido"></div>
+
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
